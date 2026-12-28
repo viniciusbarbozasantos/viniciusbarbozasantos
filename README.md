@@ -1,16 +1,20 @@
 # Olá, eu sou Vinícius Barboza 👋
 
-Estudante de Engenharia de Computação e desenvolvedor júnior, com interesse em cibersegurança.
+Estudante de Engenharia de Computação e desenvolvedor júnior em C#, com interesse em cibersegurança.
 
 ## Projeto em destaque
 
 **[SistemaEstoqueFeira](https://github.com/viniciusbarbozasantos/SistemaEstoqueFeira)**
-Sistema desktop (C#, Windows Forms e SQL Server) para controlar estoque e vendas de uma feira de produtos artesanais, com fechamento semanal e relatórios mensais.
+
+Sistema desktop para controlar estoque e vendas de uma feira de produtos artesanais, com fechamento semanal e relatórios mensais.
+
+## Tecnologias
+
+C#, .NET, Windows Forms e SQL Server.
 
 ## Estudando agora
 
-- Desenvolvimento web: TypeScript, Next.js, NestJS e PostgreSQL
-- Segurança de aplicações
+Desenvolvimento web (TypeScript, Next.js, NestJS e PostgreSQL) e segurança de aplicações.
 
 ## Contato
 
