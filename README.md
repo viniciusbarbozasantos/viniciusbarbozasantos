@@ -12,4 +12,4 @@ Desenvolvimento web (TypeScript, Next.js, NestJS e PostgreSQL) e segurança de a
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/vin%C3%ADcius-barboza-4121b5456) · [barbozaforce511@gmail.com](mailto:barbozaforce511@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vinicius-barboza-dev) · [barbozaforce511@gmail.com](mailto:barbozaforce511@gmail.com)
