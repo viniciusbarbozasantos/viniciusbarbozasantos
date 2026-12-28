@@ -2,12 +2,6 @@
 
 Estudante de Engenharia de Computação e desenvolvedor júnior em C#, com interesse em cibersegurança.
 
-## Projeto em destaque
-
-**[SistemaEstoqueFeira](https://github.com/viniciusbarbozasantos/SistemaEstoqueFeira)**
-
-Sistema desktop para controlar estoque e vendas de uma feira de produtos artesanais, com fechamento semanal e relatórios mensais.
-
 ## Tecnologias
 
 C#, .NET, Windows Forms e SQL Server.
